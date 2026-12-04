@@ -1,31 +1,68 @@
 <div align="center">
 
-<!-- Header Banner SVG Gelombang Dinamis -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B192C,50:1E3E62,100:0066CC&height=180&section=header&text=WAREHOUSE%20FG%20WMS&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=PT%20Indofood%20CBP%20Sukses%20Makmur%20Tbk%20%E2%80%A2%20Divisi%20Noodle&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
-
-<!-- Animasi Teks Mengetik Real-Time -->
-<a href="https://github.com/Marwann-styd/LARAVEL-KULIYEHH">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Real-Time+2D+Rack+Occupancy+%26+Pallet+Tracking;Multi-Warehouse+Isolation+(FG-01+%26+FG-02);PostgreSQL+Pessimistic+Locking+Concurrency;Automated+Bad+Stock+Lock+%26+Camera+Proof" alt="Typing SVG" />
-</a>
-
-<br/>
-
-[![Stack](https://img.shields.io/badge/Laravel_11-PostgreSQL-0F172A?style=for-the-badge&logo=laravel&logoColor=FF2D20&labelColor=0F172A)](https://laravel.com/)
-[![Security](https://img.shields.io/badge/Concurrency-lockForUpdate()-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8&labelColor=0F172A)](https://www.postgresql.org/)
-[![Deployment](https://img.shields.io/badge/Unit_Aktif-FG--02_Padalarang-0F172A?style=for-the-badge&logo=statuspage&logoColor=10B981&labelColor=0F172A)]()
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=170&section=header&text=Marwan%20Setyadi&fontSize=40&fontColor=38BDF8&fontAlignY=38&desc=Informatics%20Engineering%20%E2%80%A2%20Backend%20%26%20Network%20Enthusiast&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
 
 ```text
-┌────────────────────────────────────────────────────────────────────────────┐
-│  SYS_NODE : WAREHOUSE-FG // DIVISI NOODLE (CABANG BANDUNG - PADALARANG)    │
-│  ENGINE   : PHP 8.x • LARAVEL • POSTGRESQL (ACID + PESSIMISTIC LOCK)       │
-│  UNITS    : [FG-01: STANDBY]   [FG-02: ACTIVE_DEMO]   [RBAC: 4_ROLES]      │
-└────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────┐
+│  whoami  : Marwan Setyadi (@Marwann-styd)                               │
+│  focus   : Backend Web Architecture • Network Infra • AI-Assisted Dev   │
+│  status  : Building Finished Goods WMS & Exploring Go Backend           │
+└─────────────────────────────────────────────────────────────────────────┘
 ```
-
-[⚡ Arsitektur](#-ringkasan-arsitektur--teknologi) • [🚀 Fitur Utama](#-fitur-utama--aturan-bisnis-business-logic) • [🔐 Matriks RBAC](#-matriks-hak-akses-pengguna-rbac) • [⚙️ Instalasi](#️-panduan-instalasi--pengujian-lokal) • [🔑 Akun Demo](#-akun-pengujian-sistem-unit-fg-02)
 
 </div>
 
 ---
+
+### 👨‍💻 Tentang Gue
+
+Mahasiswa Teknik Informatika yang fokus ngebangun sistem backend yang rapi, aman, dan siap pakai di operasional lapangan—mulai dari arsitektur database relasional sampai konfigurasi jaringan dan server.
+
+- 🔭 **Saat ini lagi fokus:** Menyelesaikan proyek Kerja Praktik **Warehouse Finished Goods Monitoring System (WMS)** berbasis Laravel & PostgreSQL.
+- 🌱 **Lagi eksplorasi:** Backend development dengan **Go (Golang)** serta integrasi AI coding workflow.
+- 🛠️ **Sehari-hari ngoprek:** Web app full-stack, skema database transaksional, serta topologi jaringan MikroTik & OpenWrt.
+
+---
+
+### ⚙️ Tech Stack & Tools
+
+<div align="center">
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
+
+---
+
+### 🚀 Featured Project
+
+#### 📦 [Warehouse Finished Goods Monitoring System (WMS)](https://github.com/Marwann-styd/LARAVEL-KULIYEHH)
+Sistem informasi pemantauan kapasitas rak 2D, mutasi pallet (`IN / OUT / MOVE`), kontrol *concurrency* stok dengan PostgreSQL *Pessimistic Locking*, serta pelaporan *Bad Stock* dilengkapi bukti kamera lapangan.
+
+---
+
+### 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Marwann-styd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marwann-styd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Marwann--styd-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Marwann-styd)
+
+*"Clean architecture, reliable data, zero drama in production."*
+
+</div>
