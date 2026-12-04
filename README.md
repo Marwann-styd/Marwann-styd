@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=170&section=header&text=Marwan%20Setyadi&fontSize=40&fontColor=38BDF8&fontAlignY=38&desc=Informatics%20Engineering%20%E2%80%A2%20Backend%20%26%20Network%20Enthusiast&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
+# MARWAN SETYADI
+**Informatics Engineering • Backend & Network Enthusiast**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-marwann--styd.github.io-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marwann-styd.github.io/marwan-portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-@Marwann--styd-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Marwann-styd)
+
+```
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────┐
@@ -48,20 +54,7 @@ Sistem informasi pemantauan kapasitas rak 2D, mutasi pallet (`IN / OUT / MOVE`),
 
 ---
 
-### 📊 GitHub Activity
-
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Marwann-styd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marwann-styd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-
-</div>
-
----
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Marwann--styd-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Marwann-styd)
 
 *"Clean architecture, reliable data, zero drama in production."*
 
