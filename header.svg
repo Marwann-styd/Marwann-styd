@@ -1,3 +1,35 @@
-<svg fill="none" viewBox="0 0 850 200" width="850" height="200" xmlns="http://www.w3.org/2000/svg">
-  
-    
+<svg width="850" height="190" viewBox="0 0 850 190" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16">
+        <animate attributeName="stop-color" values="#090D16;#0C4A6E;#1E1B4B;#090D16" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#0F172A">
+        <animate attributeName="stop-color" values="#0F172A;#1E1B4B;#0C4A6E;#0F172A" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="850" height="190" rx="14" fill="url(#bgGrad)" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.5" />
+
+  <text x="425" y="55" fill="#38BDF8" font-family="monospace" font-size="13" letter-spacing="2" text-anchor="middle">
+    // SYSTEM_ONLINE • INFORMATICS ENGINEERING
+  </text>
+
+  <text x="425" y="108" fill="url(#textGrad)" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="bold" letter-spacing="3" text-anchor="middle">
+    MARWAN SETYADI
+  </text>
+
+  <text x="425" y="148" fill="#94A3B8" font-family="monospace" font-size="14" text-anchor="middle">
+    &gt; Backend Architecture • Network Infra • AI-Assisted Dev
+    <tspan fill="#38BDF8" font-weight="bold">_
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+    </tspan>
+  </text>
+</svg>
