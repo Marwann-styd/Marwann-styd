@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Marwan Setyadi Header" />
+<img src="https://raw.githubusercontent.com/Marwann-styd/Marwann-styd/main/header.svg" width="100%" alt="Marwan Setyadi Header" />
 
 <br/>
 
