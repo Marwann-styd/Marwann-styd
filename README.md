@@ -6,7 +6,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-marwann--styd.github.io-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marwann-styd.github.io/marwan-portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-@Marwann--styd-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Marwann-styd)
 
-```
+</div>
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────┐
@@ -15,8 +15,6 @@
 │  status  : Building Finished Goods WMS & Exploring Go Backend           │
 └─────────────────────────────────────────────────────────────────────────┘
 ```
-
-</div>
 
 ---
 
